@@ -17,15 +17,15 @@ $data = $_SESSION['siswa'][$index];
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detail Nilai Siswa</title>
-    <script src="assets/js/tailwind.js"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="p-4 font-[Arial] text-gray-900">
+<body>
 
-    <h2 class="my-5 text-2xl font-bold">Detail Nilai Siswa</h2>
+    <h2 class="judul">Detail Nilai Siswa</h2>
 
-    <div class="overflow-x-auto">
-        <table class="w-full border-collapse text-left [&_td]:border [&_td]:border-gray-300 [&_td]:p-2 [&_th]:border [&_th]:border-gray-300 [&_th]:p-2">
-            <thead class="bg-gray-100">
+    <div class="tabel">
+        <table>
+            <thead>
                 <tr>
                     <th>Nama</th>
                     <th>Matematika</th>
@@ -54,7 +54,7 @@ $data = $_SESSION['siswa'][$index];
         </table>
     </div>
 
-    <a href="index.php" class="mt-4 inline-block text-blue-700 underline">&laquo; Kembali</a>
+    <a href="index.php" class="kembali">&laquo; Kembali</a>
 
 </body>
 </html>

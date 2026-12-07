@@ -46,7 +46,7 @@ function keterangan(array $siswa): string
 
 function warnaKeterangan(array $siswa): string
 {
-    return keterangan($siswa) === 'Lulus' ? 'text-green-700' : 'text-red-600';
+    return keterangan($siswa) === 'Lulus' ? 'lulus' : 'tidak-lulus';
 }
 
 function aman(string $teks): string

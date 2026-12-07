@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 16px;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #101828;
+}
+
+.kop {
+    text-align: center;
+    border-bottom: 4px solid #000;
+    padding-bottom: 4px;
+}
+
+.kop img {
+    display: block;
+    width: 96px;
+    height: auto;
+    margin: 0 auto 12px;
+}
+
+.kop h1,
+.kop h2 {
+    font-size: 24px;
+    line-height: 28px;
+}
+
+.garis {
+    margin-top: 4px;
+    border-bottom: 2px solid #000;
+}
+
+form {
+    max-width: 400px;
+    margin: 36px auto 0;
+}
+
+label {
+    display: block;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 4px 8px;
+    border: 1px solid #6a7282;
+    font: inherit;
+}
+
+button {
+    padding: 8px 20px;
+    border: 0;
+    border-radius: 4px;
+    background: #4caf50;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #008236;
+}
+
+.error {
+    margin-bottom: 12px;
+    padding: 8px;
+    border-radius: 4px;
+    background: #ffe2e2;
+    color: #c10007;
+}
+
+.judul {
+    margin: 20px 0;
+    font-size: 24px;
+}
+
+.tabel {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 8px;
+    border: 1px solid #d1d5dc;
+}
+
+thead,
+tfoot {
+    background: #f3f4f6;
+}
+
+tfoot {
+    font-weight: bold;
+}
+
+a {
+    color: #1447e6;
+    text-decoration: underline;
+}
+
+.lulus {
+    color: #008236;
+}
+
+.tidak-lulus {
+    color: #e7000b;
+}
+
+.kembali {
+    display: inline-block;
+    margin-top: 16px;
+}
